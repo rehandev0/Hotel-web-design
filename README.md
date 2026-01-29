@@ -24,6 +24,36 @@ This project focuses on clean UI, responsiveness, and beginner-friendly code str
 - **Bootstrap 5**
 - **VS Code**
 
+
+## 📸 Screenshots
+
+### Home Page
+![Home Page](img/Screenshot-home.png)
+
+
+## 🎯 Purpose of This Project
+
+This project was created to:
+- Practice **HTML, CSS, and Bootstrap**
+- Improve **responsive layout skills**
+- Build a strong **front-end portfolio project**
+
 ---
 
-## 📂 Project Structure
+## ✨ Future Improvements
+
+- Add JavaScript interactivity
+- Add booking form
+- Connect with backend
+- Improve animations
+
+---
+
+## 👨‍💻 Author
+
+**Rehan**  
+Front-End Developer (Learning Phase)
+
+---
+
+⭐ If you like this project, don’t forget to star the repository!
