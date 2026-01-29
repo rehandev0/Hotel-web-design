@@ -1,0 +1,28 @@
+.masonry {
+    column-count: 3;
+    column-gap: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    display: block;
+}
+
+.gallery {
+    column-count: 3;
+    column-gap: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    display: block;
+}
+
+.gallery img {
+    transition: 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    filter: brightness(0.5);
+}

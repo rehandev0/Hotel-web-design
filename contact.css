@@ -1,0 +1,15 @@
+.contact-link{
+    padding-left: 20px;
+    text-decoration: none;
+    color: black;
+}
+.contact-text{
+        padding-left: 40px;
+
+}
+.send-btn{
+    margin-left: 200px;
+}
+textarea{
+    height: 150px;
+}

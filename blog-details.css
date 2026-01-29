@@ -1,0 +1,5 @@
+header {
+    min-height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.247), rgba(0, 0, 0, 0.4)),
+        url('img/hreo\ pic.avif') center/cover no-repeat;
+}

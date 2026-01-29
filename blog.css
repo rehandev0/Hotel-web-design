@@ -1,0 +1,76 @@
+header {
+    min-height: 700px;
+    background: linear-gradient(rgba(0, 0, 0, 0.247), rgba(0, 0, 0, 0.4)),
+        url('img/blog-bg.avif') center/cover no-repeat;
+}
+
+.img-box {
+    height: 200px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.category-item {
+    background-color: rgba(0, 0, 0, 0.74);
+    height: 160px;
+    margin: 20px 20px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.category-item:hover {
+    background-color: rgba(250, 213, 4, 0.726);
+
+}
+
+.blog_info a {
+    text-decoration: none;
+    color: black;
+}
+
+.blog_details a {
+    text-decoration: none;
+}
+
+.view-btn {
+    background-color: beige;
+    color: black;
+}
+
+.search {
+    border-radius: 25px;
+    background-color: rgb(236, 214, 9);
+}
+
+.blog_right_sidebar {
+    border: 1px solid beige;
+    padding: 10px 10px;
+}
+
+.post_item {
+    margin-left: 30px;
+}
+
+.widget_title {
+    padding: 5px 8px;
+    background-color: rgb(255, 230, 0);
+}
+
+ul {
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    color: gray;
+}
+
+.tags {
+    text-decoration: none;
+    color: black;
+    border: 1px solid gray;
+    background-color: beige;
+    padding: 3px 5px;
+    margin-left: 5px;
+}

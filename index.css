@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    padding: 0;
+}
+
+.custom-navbar {
+    padding: 20px 30px 25px 30px;
+}
+
+.nav-link {
+    color: #222 !important;
+    padding-top: 15px;
+    margin-left: 15px;
+    transition: 0.3s ease;
+    font-size: 14px;
+    position: relative;
+    font-size: 13px;
+}
+
+.nav-link.active {
+    color: rgb(42, 94, 238) !important;
+    font-weight: 400;
+}
+
+.nav-link-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    border-radius: 20px;
+    background: rgb(0, 174, 255);
+    transition: 0.4s;
+}
+
+.nav-link-line:hover::after {
+    width: 100%;
+}
+.nav-link-line.active::after {
+    width: 100%;
+}
+.nav-link:hover {
+    color: rgb(15, 149, 238) !important;
+}
+
+
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    transform: translateY(15px);
+    transition: 0.4s;
+    display: block;
+    visibility: hidden;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+}
+
+header {
+    min-height: 800px;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('img/hreo\ pic.avif') center/cover no-repeat;
+}
+
+.hero-section {
+    margin-top: 150px;
+    animation: fadeUp 1s ease forwards;
+}
+
+.small-text {
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.hero-text {
+    max-width: 600px;
+    margin: auto;
+    opacity: 0.9;
+}
+
+
+.theme-btn {
+    background: orange;
+    color: white;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.theme-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #ff8800;
+    transition: 0.6s ease;
+    z-index: -1;
+}
+
+.theme-btn:hover::before {
+    left: 0;
+}
+
+
+.hotel-booking {
+    margin-top: 190px;
+    background: rgb(1, 1, 37);
+    color: white;
+}
+
+.date-text {
+    background: transparent;
+    border: 1px solid gray;
+    color: white;
+}
+
+.date-input {
+    background: transparent;
+    border: 1px solid gray;
+    color: white;
+}
+
+.age-select {
+    background: transparent;
+    color: white;
+    transition: 0.3s;
+}
+
+.age-select:hover {
+    transform: scale(1.03);
+    border-color: orange;
+}
+
+.book-btn {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: 0.5s ease;
+}
+
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hotel-img {
+    height: 250px;
+    border-radius: 10px;
+    background-position: center;
+    background-size: cover;
+    transition: 0.3s ease;
+}
+
+.room1 {
+    background-image: url('img/room1.jpg');
+}
+
+.room2 {
+    background-image: url('img/room2.jpg');
+}
+
+.room3 {
+    background-image: url('img/room3.jpg');
+}
+
+.room4 {
+    background-image: url('img/room4.jpg');
+}
+
+.hotel-img a {
+    margin-top: 190px;
+}
+
+.hotel-img:hover {
+    transform: scale(1.05);
+}
+
+.facilities_area {
+    min-height: 750px;
+    background: linear-gradient(rgba(7, 9, 24, 0.836), rgba(10, 13, 32, 0.842)),
+        url('img/facility\ bg.webp') center/cover no-repeat;
+}
+
+.facility-container {
+    padding-top: 100px;
+}
+
+.facilities_item {
+    border: 1px solid rgb(170, 170, 167);
+    border-radius: 10px;
+    margin-top: 40px;
+    padding: 15px 40px;
+    transition: 0.3s ease;
+
+}
+
+.facilities_item i {
+    vertical-align: middle;
+    padding-right: 20px;
+}
+
+.facilities_item:hover {
+    transform: scale(1.05);
+    border-color: #ff8800;
+}
+
+.facilities_item p {
+    font-size: 15px;
+}
+
+.about-btn {
+    padding: 10px 20px;
+    background-color: black;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: 0.5s ease;
+}
+
+.testimonial_area {
+    min-height: 450px;
+}
+
+.testimonial-img {
+    padding-right: 30px;
+    height: 80px;
+    vertical-align: middle;
+
+}
+
+.testimonial-item {
+    border: 1px solid rgb(216, 212, 212);
+}
+
+.testimonial-item a {
+    text-decoration: none;
+}
+
+.star a {
+    color: rgb(247, 223, 10);
+}
+
+.testimonial-item {
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.4s ease;
+}
+
+.testimonial-item:hover {
+    transform: translateY(-8px);
+}
+
+.carousel-item {
+    transition: transform 0.8s ease-in-out;
+}
+
+.tag-btn {
+    text-decoration: none;
+    padding: 3px 10px;
+    font-size: 15px;
+    border-radius: none;
+    color: black;
+    border: 1px solid black;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: 0.5s ease;
+    background: white;
+}
+
+.img-box {
+    height: 260px;
+    overflow: hidden;
+}
+
+.blog-img {
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.img-box:hover .blog-img {
+    transform: translateX(-10px) scale(1.1);
+}
+
+.blog-details a {
+    text-decoration: none;
+}
+
+.link-hover:hover {
+    color: #ffc107 !important;
+    transition: 0.3s;
+}
+
+.insta-hover:hover {
+    transform: scale(1.1);
+    transition: 0.4s;
+}
+
+.social-hover:hover {
+    background-color: #ffc107 !important;
+    color: #000 !important;
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+.social-hover {
+    border-color: #858383;
+    color: #555353;
+}
+
+footer {
+    background-color: rgb(2, 2, 37);
+    height: auto;
+    min-height: 500px;
+}
+
+.new-stteler-input {
+    background: transparent;
+    border-color: rgb(95, 93, 93);
+}
